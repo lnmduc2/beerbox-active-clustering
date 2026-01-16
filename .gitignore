@@ -1,0 +1,9 @@
+data/*
+golden_clusters/*
+golden_embeddings/*
+.gradio
+**/__pycache__
+**.pyc
+.venv/
+data/
+data.zip

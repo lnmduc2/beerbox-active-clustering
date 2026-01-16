@@ -1,0 +1,18 @@
+LABELS_MAP = {
+    0: "(0) Heineken Silver (trắng)",
+    1: "(1) Heineken Silver Coolpack",
+    2: "(2) Tiger",
+    3: "(3) Tiger Coolpack",
+    4: "(4) Tiger Crystal",
+    5: "(5) Tiger Crystal Coolpack",
+    6: "(6) Bia Việt",
+    7: "(7) Heineken (xanh)",
+    8: "(8) Heineken Coolpack",
+    9: "(9) Tiger Soju",
+    10: "(10) Tiger Platinum",
+    11: "(11) Larue",
+    12: "(12) Larue Smooth",
+    13: "(13) Larue Special",
+    14: "(14) Bivina",
+    15: "(15) Edelweiss",
+}
